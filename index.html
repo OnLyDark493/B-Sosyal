@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B Sosyal • Giriş Yap</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+    <div id="auth-page">
+        <div class="auth-main">
+            <div class="phones-image">
+                <img src="https://www.instagram.com/static/images/homepage/screenshots/screenshot1-2x.png/cfd51432c57d.png" alt="B Sosyal">
+            </div>
+            
+            <div class="auth-forms">
+                <div class="login-box">
+                    <h1 class="logo-font">B Sosyal</h1>
+                    <div class="form-container">
+                        <input type="text" id="user-input" placeholder="Telefon numarası, kullanıcı adı veya e-posta">
+                        <input type="password" id="pass-input" placeholder="Şifre">
+                        <button id="login-btn" onclick="sistemeGirisYap()">Giriş yap</button>
+                        
+                        <div class="divider">
+                            <div class="line"></div>
+                            <div class="or">YA DA</div>
+                            <div class="line"></div>
+                        </div>
+                        
+                        <a href="#" class="forgot-password">Şifreni mi unuttun?</a>
+                    </div>
+                </div>
+
+                <div class="redirect-box">
+                    <p id="redirect-text">Hesabın yok mu? <a href="javascript:void(0)" onclick="formuDegistir()">Kaydol</a></p>
+                </div>
+            </div>
+        </div>
+
+        <footer class="auth-footer">
+            <div class="footer-links">
+                <span>B Sosyal</span><span>Hakkında</span><span>Blog</span><span>Gizlilik</span><span>Koşullar</span><span>B Sosyal AI</span>
+            </div>
+            <div class="copyright">© 2026 B Sosyal from B Sosyal</div>
+        </footer>
+    </div>
+
+    <div id="main-app" style="display: none;">
+        <nav class="navbar">
+            <div class="nav-content">
+                <span class="logo">B Sosyal</span>
+                <button class="logout-icon" onclick="sistemdenCik()"><i class="fa-solid fa-right-from-bracket"></i></button>
+            </div>
+        </nav>
+        <main id="app-container" class="main-container"></main>
+        <nav class="bottom-nav">
+            <button onclick="sayfaYukle('ana-sayfa')"><i class="fa-solid fa-house"></i></button>
+            <button onclick="sayfaYukle('kesfet')"><i class="fa-solid fa-magnifying-glass"></i></button>
+            <button onclick="sayfaYukle('profil')"><i class="fa-regular fa-user"></i></button>
+        </nav>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
